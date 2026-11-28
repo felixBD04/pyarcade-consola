@@ -13,7 +13,8 @@ from Animaciones.despedida import animacion_despedida
 from Juegos.adivinar import jugarAdivinarNumero
 from Juegos.piedraPapelTijera import jugarPiedraPapelTijer
 from Juegos.Ahorcado import jugarAhorcado
-from  Juegos.Buscaminas import jugarBuscaMinas
+from Juegos.triki import jugarTriki
+from Juegos.Buscaminas import jugarBuscaMinas
 
 #colores
 RESET = "\033[0m"
@@ -27,7 +28,7 @@ JUEGOS = [
     ("Adivina el número", jugarAdivinarNumero, 1),
     ("Piedra, papel o tijera", jugarPiedraPapelTijer, 1),   # cambiar None por jugar_piedra_papel_tijera
     ("Ahorcado", jugarAhorcado, 2),                 # cambiar None por jugar_ahorcado
-    ("Triki", None, 2),
+    ("Triki", jugarTriki, 2),
     ("Buscaminas", None, 3),
 ]
 
