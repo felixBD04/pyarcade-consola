@@ -1,11 +1,31 @@
 import random
 
-alimentos = ["manzana", "fresa", "sandia", "melon", "frambuesa", "durazno", "cereza", "aguacate",
-             "mandarina", "granadilla", "tomate", "arandano"]
-tecnologia = ["programacion","desarrollo", "procesador", "teclado", "monitor",
-             "internet", "algoritmo", "variable", "funcion", "condicional", "bucle", ]
-objetos = ["computador", "celular", "televisor", "congelador","corrector", "espatula", "estufa",
-           "audifonos","impresora","ventilador", "resaltador","esfero"]
+CATEGORIAS = {
+    "Alimentos": [
+        "manzana", "fresa", "sandia", "melon", "frambuesa", "durazno",
+        "cereza", "aguacate", "mandarina", "granadilla", "tomate", "arandano",
+        "naranja", "banano", "papaya", "guayaba", "maracuya", "guanabana",
+        "lulo", "mora", "ciruela", "mango", "pera", "limon",
+        "coco", "zanahoria", "brocoli", "espinaca", "lechuga", "cebolla",
+        "pepino", "pimenton", "lenteja", "garbanzo", "almendra", "avellana"
+    ],
+    "Tecnologia": [
+        "programacion", "desarrollo", "procesador", "teclado", "monitor", "internet",
+        "algoritmo", "variable", "funcion", "condicional", "bucle", "servidor",
+        "navegador", "software", "hardware", "memoria", "pantalla", "bateria",
+        "cargador", "archivo", "carpeta", "sistema", "codigo", "consola",
+        "terminal", "camara", "microfono", "altavoz", "conexion", "antena",
+        "satelite", "robotica", "aplicacion", "interfaz", "compilador", "diccionario"
+    ],
+    "Objetos": [
+        "computador", "celular", "televisor", "congelador", "corrector", "espatula",
+        "estufa", "audifonos", "impresora", "ventilador", "resaltador", "esfero",
+        "cuaderno", "mochila", "maleta", "billetera", "paraguas", "sombrilla",
+        "espejo", "cepillo", "almohada", "cobija", "lampara", "escritorio",
+        "armario", "candado", "linterna", "tijeras", "grapadora", "calculadora",
+        "reloj", "gafas", "botella", "sarten", "licuadora", "microondas"
+    ]
+}
 
 RESET = "\033[0m"
 NEGRITA = "\033[1m"
@@ -53,18 +73,17 @@ def incorrecto(numero_errores:int):
 def menu_Ahorcado():
     print(NEGRITA+CIAN+"Bienvenido/a al juego del ahorcado"+RESET)
     print("Seleccione una categoría:")
-    print("   1. Alimentos")
-    print("   2. Tecnología")
-    print("   3. Objetos")
+    for i, categoria in enumerate(CATEGORIAS, start=1):
+        print(f"   {i}. {categoria}.")
 
-    categoria=int(input("Ingrese el número de la categoría que desea elegir: "))
+    categoria = int(input("Ingrese el número de la categoría que desea elegir: "))
 
     if categoria == 1:
-        palabra_Adivinable = random.choice(alimentos) 
+        palabra_Adivinable = random.choice(CATEGORIAS["Alimentos"]) 
     elif categoria == 2:
-        palabra_Adivinable = random.choice(tecnologia)
+        palabra_Adivinable = random.choice(CATEGORIAS["Tecnologia"])
     elif categoria == 3:
-        palabra_Adivinable = random.choice(objetos)
+        palabra_Adivinable = random.choice(CATEGORIAS["Objetos"])
     else:
         print(f"{ROJO}No selecciono una opción válida, vuelva a ingresar: {RESET}")
         while categoria != 1 and categoria !=2 and categoria !=3:
@@ -73,7 +92,7 @@ def menu_Ahorcado():
     return palabra_Adivinable
 
 #Desarrollo del juego
-def juego_Ahorcado():
+def jugarAhorcado():
     palabra_Adivinable=menu_Ahorcado()        
     palabra=["_"]*len(palabra_Adivinable)
     print(" ".join(palabra))
@@ -108,4 +127,4 @@ def juego_Ahorcado():
         print(f"La palabra final era: {palabra_Adivinable} ")
 
 if __name__ == "__main__":
-    juego_Ahorcado()
+    jugarAhorcado()

@@ -12,12 +12,10 @@ from Animaciones.inicio import animacion_inicio
 from Animaciones.despedida import animacion_despedida
 from Juegos.adivinar import jugarAdivinarNumero
 # from juegos.piedra_papel_tijera import jugar_piedra_papel_tijera
-# from juegos.ahorcado import jugar_ahorcado
+from Juegos.Ahorcado import jugarAhorcado
 from  Juegos.Buscaminas import jugarBuscaMinas
 
-# ---------------------------------------------------------------------------
-# Colores ANSI
-# ---------------------------------------------------------------------------
+#colores
 RESET = "\033[0m"
 NEGRITA = "\033[1m"
 CIAN = "\033[96m"
@@ -25,14 +23,10 @@ AMARILLO = "\033[93m"
 ROJO = "\033[91m"
 GRIS = "\033[90m"
 
-# ---------------------------------------------------------------------------
-# Lista de juegos: (nombre que ve el usuario, función que lo ejecuta, dificultad 1-3)
-# Si la función es None, el juego aparece en gris como "(pronto)".
-# ---------------------------------------------------------------------------
 JUEGOS = [
     ("Adivina el número", jugarAdivinarNumero, 1),
     ("Piedra, papel o tijera", None, 1),   # cambiar None por jugar_piedra_papel_tijera
-    ("Ahorcado", None, 2),                 # cambiar None por jugar_ahorcado
+    ("Ahorcado", jugarAhorcado, 2),                 # cambiar None por jugar_ahorcado
     ("Triki", None, 2),
     ("Buscaminas", None, 3),
 ]
