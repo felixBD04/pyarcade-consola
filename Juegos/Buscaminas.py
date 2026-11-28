@@ -1,7 +1,9 @@
 import random
+
 filas=13
 columnas=6
 numeroMinas=10
+
 def creacion_tablero():
     tablero=[]
     for i in range(filas):
@@ -10,6 +12,7 @@ def creacion_tablero():
             fila.append('-')
         tablero.append(fila)
     return tablero
+
 def minas(tablero):
     #lista de todas las parejas de coordenadas del tablero
     coordenadas =[(fil,col) for fil in range(filas) for col in range(columnas)]
@@ -20,6 +23,7 @@ def minas(tablero):
         for col in range(columnas):
             if(fil,col) in posMinas:
                 tablero[fil][col]='*'
+
 def mostrar_tablero(tablero):
     #Imprime los indices de las columnas
     print("   "+" ".join(str(col) for col in range(columnas)))
@@ -46,10 +50,14 @@ def pos_minas(tablero):
                 if contador >0: 
                     tablero[fil][col]=contador #Reemplaza la posición fil,col por el número del contador de minas alrededor de esa posición
                 else:
-                    tablero[fil][col]='-'                     
-def main():
+                    tablero[fil][col]='-'
+
+                     
+def jugarBuscaMinas():
     tablero=creacion_tablero()
     minas(tablero)
     pos_minas(tablero)
     mostrar_tablero(tablero)
-main()
+
+if __name__ == "__main__":
+    jugarBuscaMinas()
