@@ -1,12 +1,12 @@
 <div align="center">
 
 ```
- ____           _                      _
-|  _ \ _   _   / \   _ __ ___ __ _  __| | ___
-| |_) | | | | / _ \ | '__/ __/ _` |/ _` |/ _ \
-|  __/| |_| |/ ___ \| | | (_| (_| | (_| |  __/
-|_|    \__, /_/   \_\_|  \___\__,_|\__,_|\___|
-       |___/
+██████╗ ██╗   ██╗ █████╗ ██████╗  ██████╗ █████╗ ██████╗ ███████╗
+██╔══██╗╚██╗ ██╔╝██╔══██╗██╔══██╗██╔════╝██╔══██╗██╔══██╗██╔════╝
+██████╔╝ ╚████╔╝ ███████║██████╔╝██║     ███████║██║  ██║█████╗  
+██╔═══╝   ╚██╔╝  ██╔══██║██╔══██╗██║     ██╔══██║██║  ██║██╔══╝  
+██║        ██║   ██║  ██║██║  ██║╚██████╗██║  ██║██████╔╝███████╗
+╚═╝        ╚═╝   ╚═╝  ╚═╝╚═╝  ╚═╝ ╚═════╝╚═╝  ╚═╝╚═════╝ ╚══════╝
 ```
 
 ### Consola de juegos clásicos para la terminal, hecha en Python
@@ -236,7 +236,7 @@ El menú lo muestra automáticamente con sus estrellas. Si la función es `None`
     <td align="center">
       <b>Juan</b><br>
       <a href="https://github.com/felixBD04">@felixBD04</a><br>
-      <sub>Menú · Animaciones · Adivina el número · Piedra, papel o tijera · Triki</sub>
+      <sub>Menú · Adivina · Piedra... · Triki</sub>
     </td>
     <td align="center">
       <b>Alison</b><br>
