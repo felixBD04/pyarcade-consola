@@ -29,7 +29,7 @@ JUEGOS = [
     ("Piedra, papel o tijera", jugarPiedraPapelTijer, 1),   # cambiar None por jugar_piedra_papel_tijera
     ("Ahorcado", jugarAhorcado, 2),                 # cambiar None por jugar_ahorcado
     ("Triki", jugarTriki, 2),
-    ("Buscaminas", None, 3),
+    ("Buscaminas", jugarBuscaMinas, 3),
 ]
 
 ANCHO_CAJA = 44  # ancho de la caja del menu

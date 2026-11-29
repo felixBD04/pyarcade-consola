@@ -130,5 +130,6 @@ def jugarBuscaMinas():
         mostrar_tablero(tablero_Visible)
         print(VERDE+NEGRITA+"Felicidades, ganaste"+RESET)
         print("")
+        
 if __name__ == "__main__":
     jugarBuscaMinas()
