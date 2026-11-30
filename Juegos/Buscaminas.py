@@ -105,6 +105,8 @@ def jugarBuscaMinas():
                 jugando=False
                 mostrar_tablero(tablero_Oculto)
                 print("")
+                input("Presiona enter para continuar")
+
             elif tablero_Visible[fila][columna]==chr(0x1F78F): #Si la casilla no ha sido destapada entonces llama a la función destapar_casillas
                 cas_destapadas+=destapar_casillas(tablero_Oculto,tablero_Visible, fila,columna)
             else:
@@ -130,6 +132,7 @@ def jugarBuscaMinas():
         mostrar_tablero(tablero_Visible)
         print(VERDE+NEGRITA+"Felicidades, ganaste"+RESET)
         print("")
+        input("Presiona enter para continuar")
         
 if __name__ == "__main__":
     jugarBuscaMinas()

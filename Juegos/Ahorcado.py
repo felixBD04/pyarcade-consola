@@ -121,12 +121,12 @@ def jugarAhorcado():
     if errores <8:
         print("")
         print(f"{NEGRITA}{VERDE}Felicidades Ganaste 😁{RESET}")
-        input("presiona enter para continuar")
+        input("Presiona enter para continuar")
     else:
         print("")
         print(f"{NEGRITA}Has perdido 🙁{RESET}")
         print(f"La palabra final era: {palabra_Adivinable} ")
-        input("presiona enter para continuar")
+        input("Presiona enter para continuar")
 
 if __name__ == "__main__":
     jugarAhorcado()
