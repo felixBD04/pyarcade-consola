@@ -1,11 +1,3 @@
-"""
-PyArcade - Consola de juegos clásicos en la terminal.
-Proyecto final de Introducción a Ciencias de la Computación.
-
-Ejecutar desde la carpeta raíz del proyecto:
-    python main.py
-"""
-
 import os
 
 from Animaciones.inicio import animacion_inicio
@@ -43,8 +35,6 @@ def estrellas(dificultad):
 
 
 def linea_caja(texto="", color=""):
-    """Dibuja una línea dentro del recuadro. El texto se rellena con espacios
-    ANTES de ponerle color, para que el borde derecho quede alineado."""
     relleno = texto.ljust(ANCHO_CAJA)
     print(CIAN + "  ║" + RESET + color + relleno + RESET + CIAN + "║" + RESET)
 
