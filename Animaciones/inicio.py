@@ -42,12 +42,11 @@ def limpiar_pantalla():
 
 
 def centrar(texto):
-    """Devuelve el texto centrado dentro del ancho de la pantalla."""
-    return texto.center(ANCHO)
+    return texto.center(ANCHO) # devulve el texto centrado seguno el ancho
 
 
 def mostrar_fotograma(lineas, color="", espera=0.1):
-    """Dibuja un fotograma completo (lista de líneas) y espera un momento."""
+    # Dibuja una fotograma completo lina por linea segun un color
     limpiar_pantalla()
     print("\n" * 4, end="")  # margen superior
     for linea in lineas:
@@ -55,18 +54,15 @@ def mostrar_fotograma(lineas, color="", espera=0.1):
     time.sleep(espera)
 
 
-# ---------------------------------------------------------------------------
-# Escenas de la animación
-# ---------------------------------------------------------------------------
 def escena_encendido():
-    """La pantalla se enciende: un punto que se convierte en una línea."""
+    #imprimen en consola las lineas que simula el priendido de un televisor antiguo
     for fotograma in FOTOGRAMAS_ENCENDIDO:
         mostrar_fotograma(["", "", fotograma], GRIS, 0.12)
     time.sleep(0.3)
 
 
 def escena_logo():
-    """El logo aparece de izquierda a derecha, columna por columna."""
+    #imprimimos el logo de izquierda a derecha agarrando solo una parte de cada linea del mimso
     ancho_logo = len(LOGO[0])
     for columna in range(0, ancho_logo + 1, 2):
         # Cada fotograma muestra solo una parte de cada línea del logo
@@ -77,14 +73,13 @@ def escena_logo():
 
 
 def escena_destello():
-    """El logo cambia de color varias veces, como un destello."""
+    #hacemos que el logo cambie de color
     colores = [MAGENTA, AMARILLO, VERDE, CIAN]
     for color in colores:
         mostrar_fotograma(LOGO, NEGRITA + color, 0.15)
 
 
 def escena_subtitulo():
-    """Escribe el subtítulo letra por letra debajo del logo."""
     subtitulo = "Consola de juegos clásicos"
     for i in range(len(subtitulo) + 1):
         mostrar_fotograma(LOGO, NEGRITA + CIAN, 0)
@@ -95,7 +90,7 @@ def escena_subtitulo():
 
 
 def escena_carga():
-    """Barra de carga que se llena de 0 % a 100 %."""
+    #Barra de carga que se llena de 0 % a 100 %.
     largo_barra = 30
     for porcentaje in range(0, 101, 5):
         llenos = porcentaje * largo_barra // 100
@@ -110,7 +105,6 @@ def escena_carga():
 
 
 def escena_presiona_enter():
-    """El mensaje parpadea unas veces y luego espera el ENTER del jugador."""
     mensaje = ">>> Presiona ENTER para comenzar <<<"
     for i in range(6):
         mostrar_fotograma(LOGO, NEGRITA + CIAN, 0)
@@ -136,8 +130,7 @@ def escena_presiona_enter():
 # ---------------------------------------------------------------------------
 # Función principal
 # ---------------------------------------------------------------------------
-def animacion_inicio():
-    """Ejecuta toda la animación de arranque de PyArcade."""
+def animacion_inicio(): #Ejecutamos todos los pasos de la animacion
     os.system("")  # activa los colores ANSI en Windows
     print("\033[?25l", end="")  # oculta el cursor durante la animación
     try:
